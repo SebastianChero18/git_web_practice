@@ -1,0 +1,7 @@
+$kind: http-request
+url: https://dummyjson.com/products/1
+method: PATCH
+body:
+  type: json
+  content: "{\r\n  \"price\": 3500\r\n}"
+order: 5000

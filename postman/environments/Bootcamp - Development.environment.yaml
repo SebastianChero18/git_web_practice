@@ -1,0 +1,4 @@
+name: Bootcamp - Development
+values:
+  - key: base_url
+    value: ''
